@@ -1,0 +1,33 @@
+name: "Suggest a correction"
+description: "Flag an inaccurate meaning, image or broken link."
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: "Reports are public. Omit private links, repository names, personal details and credentials. Crop and redact any screenshot."
+  - type: input
+    id: symbol
+    attributes:
+      label: "Which entry needs a correction?"
+      placeholder: "Status checks → Skipped"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: "Where on GitHub.com did you see it?"
+      placeholder: "Actions → workflow run list"
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: "What should change and why?"
+      description: "Share the exact wording if you can. Say if the meaning is uncertain."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Public example or supporting evidence"
+      description: "A GitHub Docs link, public page or redacted screenshot is welcome."
