@@ -17,3 +17,13 @@
 - Submit a focused change with the evidence you used. Describe uncertainty and differences across views.
 
 By contributing original text or diagrams you agree to share them under [CC BY 4.0](LICENSE). Upstream Octicons retain their [MIT licence](icons/LICENSE). See [attribution](ATTRIBUTION.md).
+
+## Accessibility checklist
+
+Before submitting a new or changed entry, check that:
+
+- the meaning identifies where the symbol appears, because the same shape can mean different things in different contexts;
+- any accessible name GitHub exposes for the symbol (for example, an aria-label or tooltip) is included when it helps identify the symbol;
+- the explanation does not rely on colour alone — name the accompanying label or state as well, so the entry still makes sense for colour-blind readers and in monochrome themes;
+- image alternative text describes the symbol and its section, or clearly marks the image as illustrative; and
+- the entry remains readable in both light and dark themes and on a narrow screen.
